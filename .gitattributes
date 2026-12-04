@@ -1,0 +1,5 @@
+*.step binary
+*.stp binary
+*.STL binary
+*.stl binary
+*.dxf -text

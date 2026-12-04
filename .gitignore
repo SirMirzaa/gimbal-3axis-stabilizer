@@ -1,0 +1,34 @@
+# KiCad auto-backups and caches
+*-backups/
+fp-info-cache
+*.kicad_prl
+*.lck
+_autosave-*
+*.bak
+
+# Large or duplicate files (the slides are summarized in README + docs/)
+*.pptx
+*.rar
+*.zip
+
+# Third-party library copy (install i2cdevlib separately, see README)
+IMU/
+
+# Coursework admin and personal photos
+PROGRESS/
+Proposal*.pdf
+/ABAB*.png
+/ABAB*.jpeg
+
+# Footprint experiments; the footprints the board uses are embedded in the .kicad_pcb
+footprint/
+
+# Vendor download leftovers next to the Processing sketch
+ABABILGANTENG/*.lib
+ABABILGANTENG/*.htm
+ABABILGANTENG/*.kicad_mod
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
