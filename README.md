@@ -46,16 +46,14 @@ The DMP output was noticeably smoother, so the final build uses it.
 
 ### Pin map
 
-| Function | Nano pin (PCB, per schematic) | Pin used by the final firmware |
+| Function | Nano pin | Connector |
 |---|---|---|
-| Servo J3 | D3 | D8 (yaw) |
-| Servo J4 | D5 | D9 (pitch) |
-| Servo J5 | D7 | D10 (roll) |
-| IMU + OLED SDA | A4 | A4 |
-| IMU + OLED SCL | A5 | A5 |
-| Power in | VIN (switched battery) | — |
-
-> **Note:** the PCB routes the servo signals to D3, D5 and D7, but `ABABILGANTENGGGG.ino` drives D8, D9 and D10 (`PIN_YAW`, `PIN_PITCH`, `PIN_ROLL`). Before flashing a fresh board, make the firmware match the wiring by changing those three `#define`s to 3, 5 and 7.
+| Yaw servo | D3 | J3 |
+| Pitch servo | D5 | J4 |
+| Roll servo | D7 | J5 |
+| IMU + OLED SDA | A4 | J7, J8 |
+| IMU + OLED SCL | A5 | J7, J8 |
+| Power in | VIN (switched battery) | J1, J6 |
 
 ### Schematic
 

@@ -20,9 +20,9 @@ float correct;
 Servo servo0; // Yaw
 Servo servo1; // Pitch
 Servo servo2; // Roll
-#define PIN_YAW   8
-#define PIN_PITCH 9
-#define PIN_ROLL  10
+#define PIN_YAW   3  // J3 on the PCB
+#define PIN_PITCH 5  // J4 on the PCB
+#define PIN_ROLL  7  // J5 on the PCB
 
 unsigned long lastOLED = 0;
 #define OLED_INTERVAL 50 // Update layar tiap 50ms
