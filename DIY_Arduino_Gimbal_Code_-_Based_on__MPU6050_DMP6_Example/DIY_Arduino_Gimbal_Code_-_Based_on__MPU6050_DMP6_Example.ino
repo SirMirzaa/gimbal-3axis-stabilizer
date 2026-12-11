@@ -4,7 +4,6 @@ const int MPU = 0x68;
 float AccX, AccY, AccZ;
 float GyroX, GyroY, GyroZ;
 float accAngleX, accAngleY;
-float gyroAngleX, gyroAngleY;
 float roll, pitch, yaw;
 float AccErrorX, AccErrorY;
 float GyroErrorX, GyroErrorY, GyroErrorZ;
@@ -57,12 +56,10 @@ void loop() {
   GyroY -= GyroErrorY;
   GyroZ -= GyroErrorZ;
 
-  gyroAngleX += GyroX * elapsedTime;
-  gyroAngleY += GyroY * elapsedTime;
-  yaw        += GyroZ * elapsedTime;
+  yaw += GyroZ * elapsedTime;
 
-  roll  = 0.96 * gyroAngleX + 0.04 * accAngleX;
-  pitch = 0.96 * gyroAngleY + 0.04 * accAngleY;
+  roll  = 0.96 * (roll  + GyroX * elapsedTime) + 0.04 * accAngleX;
+  pitch = 0.96 * (pitch + GyroY * elapsedTime) + 0.04 * accAngleY;
 
   // Format: "R:xx.xx,P:xx.xx,Y:xx.xx"
   Serial.print("R:");
